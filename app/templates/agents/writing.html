@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Writing Agent | AstraFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/user.css">
+  <link rel="stylesheet" href="/static/css/buttons.css">
+</head>
+<body>
+  <div class="ambient"><div class="blob one"></div><div class="blob two"></div><div class="blob three"></div></div>
+  <main class="page">
+    <div class="shell">
+      <header class="topbar">
+        <div><div class="brand">Astra<span>Flow</span></div><div class="muted">Writing Agent</div></div>
+        <nav class="nav-links">
+          <a class="nav-link" href="/dashboard">Dashboard</a>
+          <a class="nav-link" href="/agents/research">Research</a>
+          <a class="nav-link active" href="/agents/writing">Writing</a>
+          <a class="nav-link" href="/agents/social">Social</a>
+          <a class="nav-link" href="/agents/email">Email</a>
+          <button class="nav-link" id="logout-button" type="button">Logout</button>
+        </nav>
+      </header>
+      <section class="split">
+        <div class="panel pad">
+          <div class="eyebrow">Smart drafting</div>
+          <h1 class="title">Write in the format you need.</h1>
+          <form id="writing-form" class="stack">
+            <div class="field">
+              <label for="writing-topic">Topic</label>
+              <input id="writing-topic" type="text" placeholder="How to build a creator workflow" required>
+            </div>
+            <div class="row wrap">
+              <div class="field" style="flex:1;">
+                <label for="writing-type">Content type</label>
+                <select id="writing-type">
+                  <option value="blog">Blog</option>
+                  <option value="youtube_script">YouTube Script</option>
+                  <option value="essay">Essay</option>
+                  <option value="autobiography">Autobiography</option>
+                  <option value="linkedin_post">LinkedIn Post</option>
+                </select>
+              </div>
+              <div class="field" style="flex:1;">
+                <label for="writing-tone">Tone</label>
+                <select id="writing-tone">
+                  <option value="confident">Confident</option>
+                  <option value="friendly">Friendly</option>
+                  <option value="professional">Professional</option>
+                  <option value="bold">Bold</option>
+                </select>
+              </div>
+            </div>
+            <label class="chip"><input id="writing-bullets" type="checkbox" checked> Include bullet points</label>
+            <button class="btn btn-primary" type="submit">Generate draft</button>
+          </form>
+        </div>
+        <div class="stack">
+          <div class="panel pad">
+            <h3 id="writing-headline">Your draft headline will appear here.</h3>
+            <p id="writing-body" class="output-box subtitle">The main body will show here after generation.</p>
+          </div>
+          <div class="panel pad"><h3>Outline</h3><div id="writing-outline" class="list"></div></div>
+          <div class="panel pad"><h3>Bullet Points</h3><div id="writing-bullet-output" class="list"></div></div>
+        </div>
+      </section>
+      <section class="panel pad" style="margin-top:1.2rem;">
+        <h2>Writing History</h2>
+        <div id="writing-history" class="list"></div>
+      </section>
+      <div class="footer-space"></div>
+    </div>
+    <div id="profile-dock" class="profile-dock"></div>
+  </main>
+  <script type="module" src="/static/js/writing.js"></script>
+</body>
+</html>

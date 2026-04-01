@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup | AstraFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/auth.css">
+  <link rel="stylesheet" href="/static/css/buttons.css">
+  <link rel="stylesheet" href="/static/css/animation.css">
+</head>
+<body>
+  <div class="ambient">
+    <div class="blob one"></div>
+    <div class="blob two"></div>
+    <div class="blob three"></div>
+  </div>
+  <main class="auth-shell page">
+    <section class="auth-grid">
+      <div class="panel auth-panel auth-highlight fade-up">
+        <div>
+          <div class="eyebrow">Create your studio</div>
+          <h1 class="title">Turn your ideas into a full multi-agent operating system.</h1>
+          <p class="subtitle">Start with a polished signup flow, then unlock the animated journey screen and your four specialized agents.</p>
+        </div>
+        <div class="auth-points">
+          <div class="list-item">
+            <h4>History-aware experience</h4>
+            <p>Every action is stored so future outputs stay more relevant to each user.</p>
+          </div>
+          <div class="list-item">
+            <h4>Creator-focused dashboard</h4>
+            <p>One place for research, writing, social strategy, and email support.</p>
+          </div>
+        </div>
+      </div>
+      <div class="panel auth-panel fade-up delay-1">
+        <div class="brand">Astra<span>Flow</span></div>
+        <h2>Create your account</h2>
+        <p class="subtitle">Sign up and step into the dashboard.</p>
+        <form class="auth-form" data-auth-form data-mode="signup">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Your full name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Minimum 6 characters" required>
+          </div>
+          <button class="btn btn-primary" type="submit">Create account</button>
+          <div id="auth-error" class="muted"></div>
+        </form>
+        <p class="auth-footer">Already registered? <a href="/login">Log in instead</a></p>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/static/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings | AstraFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/buttons.css">
+</head>
+<body>
+  <div class="ambient"><div class="blob one"></div><div class="blob two"></div><div class="blob three"></div></div>
+  <main class="page">
+    <div class="shell">
+      <header class="topbar">
+        <div><div class="brand">Astra<span>Flow</span></div><div class="muted">Settings</div></div>
+        <nav class="nav-links">
+          <a class="nav-link" href="/dashboard">Dashboard</a>
+          <a class="nav-link" href="/profile">Profile</a>
+          <a class="nav-link active" href="/settings">Settings</a>
+          <button class="nav-link" id="logout-button" type="button">Logout</button>
+        </nav>
+      </header>
+      <section class="split">
+        <div class="panel pad">
+          <div class="eyebrow">Integration notes</div>
+          <h1 class="title">Connectors can grow from here.</h1>
+          <p class="subtitle">The current build gives you a working multi-agent system with history, content generation, summaries, and polished UI. For live inbox syncing, direct posting, or real-time web trend ingestion, the next step is adding OAuth or API providers on top of this base.</p>
+        </div>
+        <div class="panel pad">
+          <h3>Recommended next integrations</h3>
+          <div class="list">
+            <div class="list-item"><h4>Email sync</h4><p>IMAP or Gmail / Outlook OAuth for real inbox ingestion.</p></div>
+            <div class="list-item"><h4>Social publishing</h4><p>Platform APIs to post to LinkedIn, X, YouTube, or Instagram directly.</p></div>
+            <div class="list-item"><h4>Live web signals</h4><p>Real-time trend and search APIs to replace or augment the local trend engine.</p></div>
+          </div>
+        </div>
+      </section>
+      <div class="footer-space"></div>
+    </div>
+    <div id="profile-dock" class="profile-dock"></div>
+  </main>
+  <script type="module" src="/static/js/profile.js"></script>
+</body>
+</html>

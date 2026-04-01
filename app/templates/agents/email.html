@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Agent | AstraFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/user.css">
+  <link rel="stylesheet" href="/static/css/buttons.css">
+</head>
+<body>
+  <div class="ambient"><div class="blob one"></div><div class="blob two"></div><div class="blob three"></div></div>
+  <main class="page">
+    <div class="shell">
+      <header class="topbar">
+        <div><div class="brand">Astra<span>Flow</span></div><div class="muted">Email Agent</div></div>
+        <nav class="nav-links">
+          <a class="nav-link" href="/dashboard">Dashboard</a>
+          <a class="nav-link" href="/agents/research">Research</a>
+          <a class="nav-link" href="/agents/writing">Writing</a>
+          <a class="nav-link" href="/agents/social">Social</a>
+          <a class="nav-link active" href="/agents/email">Email</a>
+          <button class="nav-link" id="logout-button" type="button">Logout</button>
+        </nav>
+      </header>
+      <section class="split">
+        <div class="panel pad">
+          <div class="eyebrow">Inbox intake</div>
+          <h1 class="title">Summarize and answer faster.</h1>
+          <form id="email-form" class="stack">
+            <div class="field"><label for="email-sender">Sender email</label><input id="email-sender" type="email" placeholder="client@example.com" required></div>
+            <div class="field"><label for="email-subject">Subject</label><input id="email-subject" type="text" placeholder="Project update and next steps" required></div>
+            <div class="field"><label for="email-body">Email body</label><textarea id="email-body" placeholder="Paste the email content here..." required></textarea></div>
+            <button class="btn btn-primary" type="submit">Add email to inbox</button>
+          </form>
+          <div class="panel pad" style="margin-top:1rem;">
+            <h3>Inbox</h3>
+            <div id="email-list" class="list"></div>
+          </div>
+        </div>
+        <div class="stack">
+          <div class="panel pad">
+            <h3>AI Summary</h3>
+            <p id="email-summary" class="subtitle">Select an email to generate a summary.</p>
+            <div class="chip">Urgency: <span id="email-urgency">Normal</span></div>
+          </div>
+          <div class="panel pad"><h3>Reply Options</h3><div id="reply-options" class="list"></div></div>
+        </div>
+      </section>
+      <div class="footer-space"></div>
+    </div>
+    <div id="profile-dock" class="profile-dock"></div>
+  </main>
+  <script type="module" src="/static/js/email.js"></script>
+</body>
+</html>

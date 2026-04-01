@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | AstraFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/profile.css">
+  <link rel="stylesheet" href="/static/css/buttons.css">
+</head>
+<body>
+  <div class="ambient"><div class="blob one"></div><div class="blob two"></div><div class="blob three"></div></div>
+  <main class="page">
+    <div class="shell">
+      <header class="topbar">
+        <div><div class="brand">Astra<span>Flow</span></div><div class="muted">Profile</div></div>
+        <nav class="nav-links">
+          <a class="nav-link" href="/dashboard">Dashboard</a>
+          <a class="nav-link active" href="/profile">Profile</a>
+          <a class="nav-link" href="/profile/edit">Edit Profile</a>
+          <a class="nav-link" href="/settings">Settings</a>
+          <button class="nav-link" id="logout-button" type="button">Logout</button>
+        </nav>
+      </header>
+      <section class="profile-grid">
+        <div class="panel pad">
+          <div class="eyebrow">Your identity</div>
+          <h1 class="title" id="profile-name">Profile</h1>
+          <p id="profile-email" class="subtitle"></p>
+          <p id="profile-bio" class="profile-bio"></p>
+        </div>
+        <div class="stack">
+          <div class="panel pad"><h3>Language</h3><p id="profile-language" class="subtitle">Not set</p></div>
+          <div class="panel pad"><h3>Country</h3><p id="profile-country" class="subtitle">Not set</p></div>
+          <a class="panel pad" href="/profile/edit"><h3>Edit Profile</h3><p class="subtitle">Update your bio and preferences so the agents can stay more relevant.</p></a>
+        </div>
+      </section>
+      <div class="footer-space"></div>
+    </div>
+    <div id="profile-dock" class="profile-dock"></div>
+  </main>
+  <script type="module" src="/static/js/profile.js"></script>
+</body>
+</html>

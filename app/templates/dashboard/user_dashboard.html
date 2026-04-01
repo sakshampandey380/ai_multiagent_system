@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | AstraFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+  <link rel="stylesheet" href="/static/css/buttons.css">
+  <link rel="stylesheet" href="/static/css/animation.css">
+</head>
+<body>
+  <div class="ambient">
+    <div class="blob one"></div>
+    <div class="blob two"></div>
+    <div class="blob three"></div>
+  </div>
+  <main class="page" id="dashboard-page">
+    <div class="shell">
+      <header class="topbar">
+        <div>
+          <div class="brand">Astra<span>Flow</span></div>
+          <div class="muted">Multi-agent automation dashboard</div>
+        </div>
+        <nav class="nav-links">
+          <a class="nav-link active" href="/dashboard">Dashboard</a>
+          <a class="nav-link" href="/agents/research">Research</a>
+          <a class="nav-link" href="/agents/writing">Writing</a>
+          <a class="nav-link" href="/agents/social">Social</a>
+          <a class="nav-link" href="/agents/email">Email</a>
+          <a class="nav-link" href="/profile">Profile</a>
+          <button class="nav-link" id="logout-button" type="button">Logout</button>
+        </nav>
+      </header>
+
+      <section class="panel hero-card fade-up">
+        <div class="eyebrow">Dashboard</div>
+        <h1 class="title">Welcome back, <span id="welcome-name">Creator</span>.</h1>
+        <p class="subtitle hero-copy">Everything is now in one screen: your latest research, writing outputs, inbox support, and social content direction.</p>
+      </section>
+
+      <section class="dashboard-section metrics fade-up delay-1">
+        <div class="metric-card"><span class="muted">Research runs</span><strong id="stat-research">0</strong></div>
+        <div class="metric-card"><span class="muted">Content pieces</span><strong id="stat-content">0</strong></div>
+        <div class="metric-card"><span class="muted">Stored emails</span><strong id="stat-emails">0</strong></div>
+        <div class="metric-card"><span class="muted">Unread notes</span><strong id="stat-notifications">0</strong></div>
+      </section>
+
+      <section class="dashboard-section agent-grid fade-up delay-2">
+        <a class="agent-card" href="/agents/research"><h3>Research Agent</h3><p class="muted">Auto-discover trending topics, score your ideas, and save research history.</p><div class="chip">Trend score + ranked sources</div></a>
+        <a class="agent-card" href="/agents/writing"><h3>Writing Agent</h3><p class="muted">Generate blogs, scripts, essays, autobiographies, and optional bullet summaries.</p><div class="chip">Blogs, scripts, essays</div></a>
+        <a class="agent-card" href="/agents/social"><h3>Social Media Agent</h3><p class="muted">Map your niche, optional links, top post ideas, LinkedIn copy, X copy, and video suggestions.</p><div class="chip">Top ideas + social drafts</div></a>
+        <a class="agent-card" href="/agents/email"><h3>Email Agent</h3><p class="muted">Summarize inbox items and generate four different response styles for faster decision-making.</p><div class="chip">Summary + 4 replies</div></a>
+      </section>
+
+      <section class="dashboard-section split">
+        <div class="panel pad">
+          <h2>Recent Agent Activity</h2>
+          <div id="recent-logs" class="timeline"></div>
+        </div>
+        <div class="stack">
+          <div class="panel pad">
+            <h3>Recent Research</h3>
+            <div id="recent-research" class="list"></div>
+          </div>
+          <div class="panel pad">
+            <h3>Recent Writing</h3>
+            <div id="recent-content" class="list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard-section split">
+        <div class="panel pad">
+          <h2>Notifications</h2>
+          <div id="notifications-list" class="list"></div>
+        </div>
+        <div class="panel pad">
+          <h2>Quick Navigation</h2>
+          <div class="cards">
+            <a class="list-item" href="/chat"><h4>AI Chat</h4><p>Ask for quick content help and keep a conversation history.</p></a>
+            <a class="list-item" href="/profile/edit"><h4>Edit Profile</h4><p>Refine your bio, language, country, and preferences.</p></a>
+            <a class="list-item" href="/settings"><h4>Settings</h4><p>Review integration notes and future live-connector support.</p></a>
+          </div>
+        </div>
+      </section>
+      <div class="footer-space"></div>
+    </div>
+    <div id="profile-dock" class="profile-dock"></div>
+  </main>
+  <script type="module" src="/static/js/dashboard.js"></script>
+</body>
+</html>

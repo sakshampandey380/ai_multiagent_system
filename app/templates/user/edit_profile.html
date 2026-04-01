@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Profile | AstraFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/profile.css">
+  <link rel="stylesheet" href="/static/css/buttons.css">
+</head>
+<body>
+  <div class="ambient"><div class="blob one"></div><div class="blob two"></div><div class="blob three"></div></div>
+  <main class="page">
+    <div class="shell">
+      <header class="topbar">
+        <div><div class="brand">Astra<span>Flow</span></div><div class="muted">Edit Profile</div></div>
+        <nav class="nav-links">
+          <a class="nav-link" href="/dashboard">Dashboard</a>
+          <a class="nav-link" href="/profile">Profile</a>
+          <a class="nav-link active" href="/profile/edit">Edit Profile</a>
+          <button class="nav-link" id="logout-button" type="button">Logout</button>
+        </nav>
+      </header>
+      <section class="panel pad">
+        <div class="eyebrow">Personalize outputs</div>
+        <h1 class="title">Tell the agents more about you.</h1>
+        <form id="profile-form" class="stack" style="max-width:720px;">
+          <div class="field"><label for="profile-bio-input">Bio</label><textarea id="profile-bio-input" placeholder="Tell AstraFlow about your niche, audience, and goals."></textarea></div>
+          <div class="field"><label for="profile-image-input">Profile image URL</label><input id="profile-image-input" type="url" placeholder="Optional image URL"></div>
+          <div class="row wrap">
+            <div class="field" style="flex:1;"><label for="profile-language-id">Language</label><select id="profile-language-id"></select></div>
+            <div class="field" style="flex:1;"><label for="profile-country-id">Country</label><select id="profile-country-id"></select></div>
+          </div>
+          <button class="btn btn-primary" type="submit">Save profile</button>
+        </form>
+      </section>
+      <div class="footer-space"></div>
+    </div>
+    <div id="profile-dock" class="profile-dock"></div>
+  </main>
+  <script type="module" src="/static/js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chat | AstraFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/buttons.css">
+</head>
+<body>
+  <div class="ambient"><div class="blob one"></div><div class="blob two"></div><div class="blob three"></div></div>
+  <main class="page">
+    <div class="shell">
+      <header class="topbar">
+        <div><div class="brand">Astra<span>Flow</span></div><div class="muted">AI Chat</div></div>
+        <nav class="nav-links">
+          <a class="nav-link" href="/dashboard">Dashboard</a>
+          <a class="nav-link active" href="/chat">Chat</a>
+          <button class="nav-link" id="logout-button" type="button">Logout</button>
+        </nav>
+      </header>
+      <section class="split">
+        <div class="panel pad">
+          <div class="eyebrow">Ask anything</div>
+          <h1 class="title">Quick assistance for your workflow.</h1>
+          <form id="chat-form" class="stack">
+            <div class="field"><label for="chat-message">Your question</label><textarea id="chat-message" placeholder="How can I turn one research topic into a blog, a reel, and a LinkedIn post?" required></textarea></div>
+            <button class="btn btn-primary" type="submit">Send to assistant</button>
+          </form>
+        </div>
+        <div class="panel pad">
+          <h3>Conversation history</h3>
+          <div id="chat-history" class="list"></div>
+        </div>
+      </section>
+      <div class="footer-space"></div>
+    </div>
+    <div id="profile-dock" class="profile-dock"></div>
+  </main>
+  <script type="module" src="/static/js/chat.js"></script>
+</body>
+</html>

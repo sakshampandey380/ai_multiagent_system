@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Agent | AstraFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/user.css">
+  <link rel="stylesheet" href="/static/css/buttons.css">
+</head>
+<body>
+  <div class="ambient"><div class="blob one"></div><div class="blob two"></div><div class="blob three"></div></div>
+  <main class="page">
+    <div class="shell">
+      <header class="topbar">
+        <div><div class="brand">Astra<span>Flow</span></div><div class="muted">Research Agent</div></div>
+        <nav class="nav-links">
+          <a class="nav-link" href="/dashboard">Dashboard</a>
+          <a class="nav-link active" href="/agents/research">Research</a>
+          <a class="nav-link" href="/agents/writing">Writing</a>
+          <a class="nav-link" href="/agents/social">Social</a>
+          <a class="nav-link" href="/agents/email">Email</a>
+          <button class="nav-link" id="logout-button" type="button">Logout</button>
+        </nav>
+      </header>
+      <section class="split">
+        <div class="panel pad">
+          <div class="eyebrow">Topic discovery</div>
+          <h1 class="title">Research what matters now.</h1>
+          <form id="research-form" class="stack">
+            <div class="field">
+              <label for="research-topic">Topic or niche</label>
+              <input id="research-topic" type="text" placeholder="AI automation for coaches" required>
+            </div>
+            <div class="button-row">
+              <button class="btn btn-primary" type="submit">Analyze topic</button>
+              <button class="btn btn-secondary" id="auto-research" type="button">Auto research</button>
+            </div>
+          </form>
+          <div class="metric-card" style="margin-top:1rem;">
+            <span class="muted">Trend strength</span>
+            <strong id="research-score">0/100</strong>
+          </div>
+          <div class="panel pad" style="margin-top:1rem;">
+            <h3>Summary</h3>
+            <p id="research-summary" class="subtitle">Run the agent to see a concise summary.</p>
+          </div>
+        </div>
+        <div class="stack">
+          <div class="panel pad"><h3>Next Steps</h3><div id="research-steps" class="list"></div></div>
+          <div class="panel pad"><h3>Matched Trends</h3><div id="research-trends" class="list"></div></div>
+          <div class="panel pad"><h3>Relevant Sources</h3><div id="research-sources" class="list"></div></div>
+        </div>
+      </section>
+      <section class="panel pad" style="margin-top:1.2rem;">
+        <h2>Research History</h2>
+        <div id="research-history" class="list"></div>
+      </section>
+      <div class="footer-space"></div>
+    </div>
+    <div id="profile-dock" class="profile-dock"></div>
+  </main>
+  <script type="module" src="/static/js/research.js"></script>
+</body>
+</html>

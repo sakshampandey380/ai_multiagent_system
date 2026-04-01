@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Begin Journey | AstraFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+  <link rel="stylesheet" href="/static/css/buttons.css">
+  <link rel="stylesheet" href="/static/css/animation.css">
+</head>
+<body>
+  <div class="ambient">
+    <div class="blob one"></div>
+    <div class="blob two"></div>
+    <div class="blob three"></div>
+  </div>
+  <main class="journey-shell page">
+    <section class="panel journey-card fade-up">
+      <div class="eyebrow">Welcome inside</div>
+      <h1 class="title">Should we start our journey from today onwards?</h1>
+      <p class="subtitle hero-copy">Hover on yes and AstraFlow will prepare your first auto research, social strategy, and writing pack before moving you into the dashboard.</p>
+      <form id="journey-form" class="stack">
+        <div class="field">
+          <label for="journey-niche">Optional niche or topic</label>
+          <input id="journey-niche" type="text" placeholder="AI automation, personal branding, startup growth, email productivity">
+        </div>
+        <div class="journey-actions">
+          <button class="btn btn-primary" id="launch-journey" type="submit">Yes, start now</button>
+          <a class="btn btn-secondary" href="/dashboard">Skip to dashboard</a>
+        </div>
+      </form>
+      <p class="muted">Tip: hover over the first button for a smooth redirect, or click it directly.</p>
+    </section>
+  </main>
+  <script type="module" src="/static/js/dashboard.js"></script>
+</body>
+</html>
